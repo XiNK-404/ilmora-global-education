@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Abroad from Bangladesh | Malaysia — ILMORA GLOBAL EDUCATION</title>
+  <meta name="description" content="Study abroad with ILMORA GLOBAL EDUCATION. Get expert guidance on university admissions in Malaysia, scholarships info and student visa guidance.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/css/flag-icons.min.css">
+  <link rel="stylesheet" href="css/style.css?v=9">
+</head>
+<body>
+
+  <!-- ===== Top utility bar ===== -->
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-tabs">
+        <a href="index.html" class="active">For Students</a>
+        <a href="pages/universities.html">For Institutions</a>
+        <a href="pages/services.html">For Agents</a>
+      </div>
+      <div class="topbar-links">
+        <a href="pages/faq.html">FAQs</a>
+        <a href="pages/admission.html">Admission</a>
+        <a href="pages/destinations.html">Destinations</a>
+        <a href="pages/contact.html">Contact Us</a>
+        <a href="pages/about.html">About Us</a>
+      </div>
+      <div class="topbar-more-wrap">
+        <button class="topbar-more" aria-haspopup="true" aria-expanded="false">More <span class="icon" style="width:10px;height:10px">▾</span></button>
+        <div class="topbar-more-panel">
+          <a href="pages/faq.html">FAQs</a>
+          <a href="pages/admission.html">Admission</a>
+          <a href="pages/destinations.html">Destinations</a>
+          <a href="pages/contact.html">Contact Us</a>
+          <a href="pages/about.html">About Us</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Main header (dropdowns + mobile menu injected by main.js) ===== -->
+  <header class="site-header" id="site-header"></header>
+
+  <main>
+    <!-- ===== Hero slider ===== -->
+    <div class="hero" id="hero">
+      <div class="hero-slide active" style="background-image:url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?q=80&w=1800&auto=format&fit=crop')" role="img" aria-label="University campus building with students"></div>
+      <div class="hero-content" style="position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;justify-content:center">
+        <div class="container">
+          <span class="hero-kicker">Study Abroad from Bangladesh</span>
+          <h1>Your Journey to Global Education Starts Here</h1>
+          <p>From choosing the right university to preparing for your journey abroad, ILMORA GLOBAL EDUCATION guides you at every step &mdash; with Malaysia as our main destination.</p>
+          <div class="hero-actions">
+            <a href="pages/destinations.html" class="btn btn-primary">Explore Destinations</a>
+            <a href="pages/contact.html" class="btn btn-ghost-white">Free Consultation</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1800&auto=format&fit=crop')" role="img" aria-label="International students studying together"></div>
+      <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1529156069898-49953e39b3ac?q=80&w=1800&auto=format&fit=crop')" role="img" aria-label="Graduating students celebrating on campus"></div>
+      <button class="hero-arrow prev" id="hero-prev" aria-label="Previous slide"><span class="icon" data-icon="chevron-left"></span></button>
+      <button class="hero-arrow next" id="hero-next" aria-label="Next slide"><span class="icon" data-icon="chevron-right"></span></button>
+      <div class="hero-dots" id="hero-dots"></div>
+    </div>
+
+    <!-- ===== Headline (h1 under hero, like reference) ===== -->
+    <section class="headline-section">
+      <div class="container">
+        <h1>Study Abroad from Bangladesh: <span style="color:var(--primary)">Malaysia &amp; Beyond</span></h1>
+      </div>
+    </section>
+
+    <!-- ===== Stats strip ===== -->
+    <section class="stats-strip" style="padding:24px 0">
+      <div class="stats-grid">
+        <div class="stat-card"><span class="stat-icon" data-icon="users"></span><span><span class="stat-num" id="stat-1">0</span><br><span class="stat-label">Services Offered</span></span></div>
+        <div class="stat-card"><span class="stat-icon" data-icon="book-open"></span><span><span class="stat-num" id="stat-2">0</span><br><span class="stat-label">Universities Listed</span></span></div>
+        <div class="stat-card"><span class="stat-icon" data-icon="landmark"></span><span><span class="stat-num" id="stat-3">0</span><br><span class="stat-label">University Categories</span></span></div>
+        <div class="stat-card"><span class="stat-icon" data-icon="globe"></span><span><span class="stat-num" id="stat-4">0</span><br><span class="stat-label">Destinations</span></span></div>
+      </div>
+    </section>
+
+    <!-- ===== Primary CTA banner (Find the right program…) ===== -->
+    <section class="cta-banner">
+      <div class="container">
+        <div class="cta-banner-card">
+          <div class="cta-banner-inner">
+            <div class="cta-banner-left">
+              <div class="cta-banner-icon" data-icon="compass"></div>
+              <div>
+                <h2>Find the right program for your study abroad plan</h2>
+                <p>Compare institutions and study options before you apply.</p>
+              </div>
+            </div>
+            <div class="cta-banner-actions">
+              <a href="#search" class="btn-white-outline-md">Search programs</a>
+              <a href="pages/universities.html" class="btn-ghost-white btn-sm" style="border-radius:8px;padding:9px 20px">Browse institutions</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Application status card ===== -->
+    <section class="status-card-wrap">
+      <div class="container">
+        <div class="status-card reveal">
+          <div class="status-info">
+            <span class="st-icon" data-icon="file-search"></span>
+            <h3>Plan Your Application Journey</h3>
+            <p>Students and parents can request a free assessment — tell us your academic background and we'll map out your options in Malaysia and beyond.</p>
+          </div>
+          <div class="status-form">
+            <form id="assess-form">
+              <label for="assess-input">Your highest completed qualification</label>
+              <input type="text" id="assess-input" placeholder="e.g. HSC, A Levels, Diploma, Bachelor's">
+              <div class="status-result" id="assess-result"></div>
+              <button class="btn btn-primary btn-sm" type="submit" style="align-self:flex-start">Get Free Assessment</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Universities search (anchored #search) ===== -->
+    <section id="search" class="bg-soft" style="padding:48px 0">
+      <div class="container">
+        <div class="section-head reveal" style="margin-bottom:34px">
+          <h2>Search <span class="hl">Universities</span> &amp; Study Options</h2>
+          <p>Look up a university by name or browse the full directory, grouped by category.</p>
+        </div>
+        <div class="status-card reveal" style="max-width:720px;margin:0 auto;grid-template-columns:1fr">
+          <div class="status-form" style="padding:24px;align-items:stretch">
+            <form id="uni-search-form">
+              <input type="text" id="uni-search" placeholder="Search a university, e.g. Taylor's, IIUM, UPM..." style="width:100%">
+              <div style="display:flex;gap:10px;justify-content:center;margin-top:12px">
+                <button class="btn btn-primary btn-sm" type="submit">Search</button>
+                <a href="pages/universities.html" class="btn btn-outline-blue btn-sm">Browse All</a>
+              </div>
+            </form>
+            <div id="uni-search-results"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Featured institutions ===== -->
+    <section>
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Students' Favorite <span class="hl">Top Institutions</span> for Higher Education from Bangladesh</h2>
+        </div>
+        <div class="uni-grid" id="home-unis"></div>
+        <div style="text-align:center;margin-top:32px">
+          <a href="pages/universities.html" class="btn btn-outline-blue">View All Institutions</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Scholarship promo band ===== -->
+    <div class="promo-band" style="background-image:url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1800&auto=format&fit=crop')">
+      <div class="container">
+        <div class="promo-inner reveal">
+          <span class="eyebrow-chip">🎯 Scholarships &amp; Offers</span>
+          <h2>Unlock Your Future With Us</h2>
+          <p>Many Malaysian universities offer merit-based scholarships and tuition discounts for international students. We help you find institutions whose offers match your profile — and prepare a strong application.</p>
+          <div class="promo-chips">
+            <span class="chip">Merit-based options</span>
+            <span class="chip">Fee waiver possibilities</span>
+            <span class="chip">Guidance on eligibility</span>
+          </div>
+          <a href="pages/contact.html" class="btn btn-primary">Ask About Scholarships</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== Fee waiver ===== -->
+    <section>
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow-chip" style="display:inline-flex;align-items:center;gap:8px;background:#e0f2fe;color:var(--primary-dark);border-radius:9999px;padding:6px 16px;font-size:0.8rem;font-weight:600;margin-bottom:14px">🪙 Limited-time offers</span>
+          <h2>Fee <span class="hl">Waivers</span></h2>
+          <p>Some institutions periodically reduce or waive application or tuition fees for eligible international students. We keep track of current offers so you don't miss them.</p>
+        </div>
+        <div class="waiver-card reveal">
+          <div class="waiver-photo" style="background-image:url('https://images.unsplash.com/photo-1562774053-701939374585?q=80&w=1200&auto=format&fit=crop')"></div>
+          <div class="waiver-body">
+            <h3>Application Fee Waiver Opportunities</h3>
+            <p>Depending on intake period and institution, application fees can sometimes be reduced or waived. Availability changes frequently — contact us for the latest verified offers before you apply.</p>
+            <a href="pages/contact.html" class="btn btn-outline-pill" style="align-self:flex-start">Check Current Offers</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Services (pastel grid-pattern cards) ===== -->
+    <section class="bg-soft">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Our <span class="hl">Services</span></h2>
+          <p>Professional guidance at every stage of your study abroad journey.</p>
+        </div>
+        <div class="svc-grid" id="home-services"></div>
+        <div style="text-align:center;margin-top:38px">
+          <a href="pages/services.html" class="btn btn-primary">All Services</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Best countries split ===== -->
+    <section>
+      <div class="container country-split">
+        <div class="country-photo-grid reveal" id="home-country-photos"></div>
+        <div class="country-copy reveal">
+          <h2>Best Countries For Study Abroad from BD</h2>
+          <p>We provide assistance for Malaysia — our main destination — plus 16 more countries across Europe, Asia and Oceania.</p>
+          <div class="country-chips" id="home-country-chips"></div>
+          <a href="pages/destinations.html" class="btn btn-primary">Explore Countries</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Popular programs ===== -->
+    <section id="programs" class="bg-soft">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Most Popular Programs for Education Abroad <span class="hl">from Bangladesh</span></h2>
+          <p>Explore our curated list of trending program fields.</p>
+        </div>
+        <div class="prog-grid" id="home-programs"></div>
+        <div style="text-align:center;margin-top:32px">
+          <a href="pages/contact.html" class="btn btn-outline-blue">Explore All Programs</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Partner universities ===== -->
+    <section>
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Universities You Can <span class="hl">Apply To</span> Through Us</h2>
+          <p>A selection from our directory of 33 Malaysian universities across three categories.</p>
+        </div>
+        <div class="partner-grid" id="home-partners"></div>
+        <div style="text-align:center;margin-top:32px">
+          <a href="pages/universities.html" class="btn btn-outline-blue">Explore All Institutions</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Admission steps ===== -->
+    <section class="bg-soft">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Your Application, <span class="hl">Guided Step by Step</span></h2>
+          <p>Eight clear stages take you from the first consultation to campus life abroad.</p>
+        </div>
+        <div class="steps-grid" id="home-steps"></div>
+        <div style="text-align:center;margin-top:32px">
+          <a href="pages/admission.html" class="btn btn-primary">View the Full Process</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== News ===== -->
+    <section>
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Latest <span class="hl">News &amp; Updates</span></h2>
+        </div>
+        <div class="news-grid" id="home-news"></div>
+      </div>
+    </section>
+
+    <!-- ===== Testimonials ===== -->
+    <section class="bg-soft">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Student <span class="hl">Success Guidance</span></h2>
+          <p>The guidance themes we aim to deliver to every family — real student stories will be added as our students progress.</p>
+        </div>
+        <div class="testi-grid" id="home-testimonials"></div>
+      </div>
+    </section>
+
+    <!-- ===== Community + contact ===== -->
+    <section>
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Join the ILMORA <span class="hl">Community</span></h2>
+        </div>
+        <div class="community-grid" id="home-community"></div>
+        <div class="contact-band reveal">
+          <div>
+            <h2>Ready to Begin Your Study Abroad Journey?</h2>
+            <p>Book a free consultation — honest advice for students and parents, with no pressure and no obligation.</p>
+          </div>
+          <a href="pages/contact.html" class="btn btn-primary">Contact Us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    (function () {
+      const I = (n) => window.Icons.get(n);
+
+      /* Inject static data-icon placeholders */
+      document.querySelectorAll("[data-icon]").forEach((el) => { el.innerHTML = window.Icons.get(el.dataset.icon); });
+      document.querySelectorAll(".icon[data-icon]").forEach((el) => { el.outerHTML = window.Icons.get(el.dataset.icon); });
+
+      /* Hero slider */
+      const slides = document.querySelectorAll(".hero-slide");
+      const dots = document.getElementById("hero-dots");
+      let cur = 0, timer;
+      slides.forEach((_, i) => {
+        const b = document.createElement("button");
+        if (i === 0) b.classList.add("active");
+        b.setAttribute("aria-label", "Slide " + (i + 1));
+        b.addEventListener("click", () => go(i));
+        dots.appendChild(b);
+      });
+      function go(i) {
+        cur = (i + slides.length) % slides.length;
+        slides.forEach((s, j) => s.classList.toggle("active", j === cur));
+        dots.querySelectorAll("button").forEach((d, j) => d.classList.toggle("active", j === cur));
+        clearInterval(timer);
+        timer = setInterval(() => go(cur + 1), 6000);
+      }
+      document.getElementById("hero-prev").addEventListener("click", () => go(cur - 1));
+      document.getElementById("hero-next").addEventListener("click", () => go(cur + 1));
+      timer = setInterval(() => go(cur + 1), 6000);
+
+      /* Animated counters */
+      const animate = (el, target) => {
+        let v = 0;
+        const step = Math.max(1, Math.round(target / 40));
+        const t = setInterval(() => { v += step; if (v >= target) { v = target; clearInterval(t); } el.textContent = v.toLocaleString(); }, 30);
+      };
+      animate(document.getElementById("stat-1"), window.SERVICES.length);
+      animate(document.getElementById("stat-2"), 33);
+      animate(document.getElementById("stat-3"), 3);
+      animate(document.getElementById("stat-4"), 1 + window.DESTINATIONS.length);
+
+      /* Free assessment mini-form */
+      document.getElementById("assess-form").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const v = document.getElementById("assess-input").value.trim();
+        const box = document.getElementById("assess-result");
+        box.className = "status-result " + (v.length >= 2 ? "ok" : "err");
+        box.textContent = v.length >= 2
+          ? `Great — students with "${v}" qualifications commonly apply for Foundation, Diploma, Bachelor's or Master's programs in Malaysia. Contact us for a personalised assessment.`
+          : "Please enter your qualification (e.g. HSC, A Levels, Diploma, Bachelor's).";
+      });
+
+      /* University search */
+      const allUnis = [];
+      Object.entries(window.UNIVERSITIES).forEach(([cat, list]) => list.forEach((u) => allUnis.push({ ...u, cat })));
+      const CATLABEL = { private: "Private University", islamic: "Islamic University", public: "Public University" };
+      document.getElementById("uni-search-form").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const q = document.getElementById("uni-search").value.trim().toLowerCase();
+        const box = document.getElementById("uni-search-results");
+        if (!q) { box.innerHTML = ""; return; }
+        const hits = allUnis.filter((u) => u.name.toLowerCase().includes(q)).slice(0, 6);
+        box.innerHTML = hits.length
+          ? hits.map((u) => `<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--border)"><span><b style="color:var(--ink)">${u.name}</b> <span style="color:var(--gray-500);font-size:0.82rem">· ${CATLABEL[u.cat]}</span></span><a class="btn-outline-pill" style="padding:6px 16px;font-size:0.8rem" href="pages/contact.html?subject=${encodeURIComponent("Enquiry: " + u.name)}">Enquire</a></div>`).join("")
+          : `<p style="color:var(--gray-500);margin:0">No match found for "<b>${q}</b>". Try the full directory — or <a href="pages/contact.html" style="color:var(--primary)">ask us directly</a>.</p>`;
+      });
+
+      /* Featured institutions — each card shows its university's characteristic building type:
+         modern glass towers (private city campuses), classic quads (public universities),
+         mosque-architecture landmarks (Islamic university) */
+      const CAMPUS_PHOTOS = [
+        "images/apu.jpg",      // APU — Asia Pacific University
+        "images/taylors.jpg",  // Taylor's University — Lakeside Campus
+        "images/um.jpg",       // University of Malaya
+        "images/iium.jpg",     // IIUM — main building with mosque arch
+        "images/sunway.jpg",   // Sunway University — main entrance
+        "images/utm.jpg",      // UTM — main entrance arch
+      ];
+      const featured = [
+        { name: "Asia Pacific University (APU)", cat: "Private University", loc: "Kuala Lumpur", est: "Est. 1993" },
+        { name: "Taylor's University", cat: "Private University", loc: "Subang Jaya", est: "Est. 1969" },
+        { name: "University of Malaya (UM)", cat: "Public University", loc: "Kuala Lumpur", est: "Est. 1905" },
+        { name: "International Islamic University Malaysia (IIUM)", cat: "Islamic University", loc: "Gombak", est: "Est. 1983" },
+        { name: "Sunway University", cat: "Private University", loc: "Bandar Sunway", est: "Est. 2004" },
+        { name: "Universiti Teknologi Malaysia (UTM)", cat: "Public University", loc: "Johor Bahru", est: "Est. 1904" },
+      ];
+      document.getElementById("home-unis").innerHTML = featured.map((u, i) => `
+        <article class="uni-card reveal">
+          <div class="uni-photo" style="background-image:url('${CAMPUS_PHOTOS[i]}')" role="img" aria-label="University campus">
+            <span class="uni-cat-tag">${u.cat}</span>
+          </div>
+          <div class="uni-body">
+            <h3>${u.name}</h3>
+            <div class="uni-loc">${I("map-pin")} Malaysia, ${u.loc}</div>
+            <div class="uni-tags">
+              <span class="tag est">${u.est}</span>
+              <span class="tag prog">International Students</span>
+              <span class="tag rank">English-Medium</span>
+            </div>
+            <a href="pages/contact.html?subject=${encodeURIComponent("Enquiry: " + u.name)}" class="btn btn-primary btn-sm">Learn More</a>
+          </div>
+        </article>`).join("");
+
+      /* Services — pastel grid-pattern cards with rotated icon tiles (reference design) */
+      const svcMeta = [
+        { icon: "compass", color: "#f43f5e", cls: "rose" },
+        { icon: "plane", color: "#06b6d4", cls: "cyan" },
+        { icon: "building", color: "#8d54ff", cls: "violet" },
+        { icon: "graduation-cap", color: "#f99c00", cls: "amber" },
+        { icon: "bed-double", color: "#00bb7f", cls: "emerald" },
+        { icon: "handshake", color: "#37b5fe", cls: "sky" },
+      ];
+      document.getElementById("home-services").innerHTML = window.SERVICES.slice(0, 6).map((s, i) => `
+        <article class="svc-card reveal ${svcMeta[i].cls}">
+          <div class="grid-pattern"></div>
+          <div class="svc-icon-tile" style="color:${svcMeta[i].color}">${I(svcMeta[i].icon)}</div>
+          <h4>${s.title}</h4>
+          <p>${s.desc}</p>
+        </article>`).join("");
+
+      /* Country photo grid + chips */
+      const COUNTRY_PHOTOS = {
+        "Malaysia": "https://images.unsplash.com/photo-1596422846543-75c6fc197f07?q=80&w=800&auto=format&fit=crop",
+        "United Kingdom": "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?q=80&w=800&auto=format&fit=crop",
+        "Germany": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?q=80&w=800&auto=format&fit=crop",
+        "Australia": "https://images.unsplash.com/photo-1524293581917-878a6d017c71?q=80&w=800&auto=format&fit=crop",
+      };
+      document.getElementById("home-country-photos").innerHTML =
+        Object.keys(COUNTRY_PHOTOS).map((c) => `
+          <a class="country-photo" href="pages/destinations.html" style="background-image:url('${COUNTRY_PHOTOS[c]}')" role="img" aria-label="${c}">
+            <span>${c}</span>
+          </a>`).join("");
+      document.getElementById("home-country-chips").innerHTML =
+        ["Malaysia", "United Kingdom", "Germany", "Australia", "Japan", "China", "New Zealand", "Italy"].map((c) =>
+          `<a class="chip ${c === "Malaysia" ? "main" : ""}" href="pages/destinations.html" aria-label="Explore ${c}">${window.flagSvg(c)} ${c}</a>`).join("") +
+        `<a class="chip" href="pages/destinations.html">+9 more</a>`;
+
+      /* Programs */
+      document.getElementById("home-programs").innerHTML = [
+        { title: "Business Administration", meta: "Diploma · Bachelor's · MBA", unis: "Widely available across private universities" },
+        { title: "Computer Science & IT", meta: "Bachelor's · Master's", unis: "APU, UCSI, MMU and more" },
+        { title: "Engineering", meta: "Bachelor's · Master's", unis: "UTM, IUKL, UniKL and more" },
+        { title: "Medicine & Health Sciences", meta: "MBBS · Pharmacy · Nursing", unis: "MAHSA, Cyberjaya, SEGi and more" },
+        { title: "Islamic Studies", meta: "Bachelor's · Master's", unis: "IIUM, USIM, MEDIU and more" },
+        { title: "Hospitality & Tourism", meta: "Diploma · Bachelor's", unis: "Available across private university colleges" },
+      ].map((p) => `
+        <article class="prog-card reveal">
+          <div class="prog-badges"><span class="tag prog">On-campus</span><span class="tag est">Enquire for offers</span></div>
+          <h3>${p.title}</h3>
+          <div class="prog-inst">${I("landmark")} ${p.unis}</div>
+          <div class="prog-meta"><span><b>Levels</b>${p.meta}</span><a class="btn-outline-pill" style="padding:7px 18px;font-size:0.8rem" href="pages/contact.html?subject=${encodeURIComponent("Program enquiry: " + p.title)}">Enquire</a></div>
+        </article>`).join("");
+
+      /* Partners */
+      const partners = [
+        { full: "University of Malaya", short: "UM" },
+        { full: "Universiti Kebangsaan Malaysia", short: "UKM" },
+        { full: "Universiti Putra Malaysia", short: "UPM" },
+        { full: "Universiti Sains Malaysia", short: "USM" },
+        { full: "Universiti Teknologi Malaysia", short: "UTM" },
+        { full: "International Islamic University Malaysia", short: "IIUM" },
+        { full: "Taylor's University", short: "TU" },
+        { full: "Asia Pacific University", short: "APU" },
+        { full: "Sunway University", short: "SU" },
+        { full: "UCSI University", short: "UCSI" },
+        { full: "MAHSA University", short: "MAHSA" },
+        { full: "Universiti Kuala Lumpur", short: "UniKL" },
+      ];
+      document.getElementById("home-partners").innerHTML = partners.map((p) => `
+        <a class="partner-card reveal" href="pages/universities.html">
+          <span class="p-initials">${p.short}</span>
+          <span class="p-name">${p.full}</span>
+        </a>`).join("");
+
+      /* Steps */
+      document.getElementById("home-steps").innerHTML = window.ADMISSION_STEPS.map((s) => window.Render.stepCard(s)).join("");
+
+      /* News */
+      const NEWS = [
+        { date: "Intake Update", title: "Planning Your Application Timeline", text: "Applications for upcoming intakes should start 4-6 months ahead. See how we help you plan each step.", thumb: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?q=80&w=700&auto=format&fit=crop" },
+        { date: "Guidance", title: "Documents Checklist for Malaysian Universities", text: "Academic transcripts, passport, photos and more - what to prepare before applying.", thumb: "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?q=80&w=700&auto=format&fit=crop" },
+        { date: "Student Life", title: "What to Expect Living in Malaysia", text: "Cost of living, accommodation options, food and climate - a practical overview for Bangladeshi students.", thumb: "https://images.unsplash.com/photo-1596422846543-75c6fc197f07?q=80&w=700&auto=format&fit=crop" },
+        { date: "Visa Process", title: "Understanding the Student Visa Journey", text: "A step-by-step overview of documentation and processing stages for international students.", thumb: "https://images.unsplash.com/photo-1569154941061-e231b4725ef1?q=80&w=700&auto=format&fit=crop" },
+      ];
+      document.getElementById("home-news").innerHTML = NEWS.map((n) => `
+        <article class="news-card reveal">
+          <div class="news-thumb" style="background-image:url('${n.thumb}')" role="img" aria-label="${n.title}"></div>
+          <div class="news-body">
+            <span class="news-date">${I("calendar")} ${n.date}</span>
+            <h3>${n.title}</h3>
+            <p>${n.text}</p>
+            <a class="read-more" href="pages/contact.html">Read more ${I("arrow-up-right")}</a>
+          </div>
+        </article>`).join("");
+
+      /* Testimonials (honest guidance themes) */
+      document.getElementById("home-testimonials").innerHTML = [
+        { name: "Guidance You Can Trust", role: "What families value most", text: "Clear explanations at every step — from choosing universities to preparing documents — so students and parents always know what happens next." },
+        { name: "Support Beyond Admission", role: "Our service promise", text: "Help doesn't end at the offer letter: visa guidance, accommodation, airport pickup and settling-in support after arrival." },
+        { name: "Honest, Student-First Advice", role: "Our approach", text: "Recommendations based on your qualifications and family budget — never overpromising, always transparent about what universities decide." },
+      ].map((t) => `
+        <article class="testi-card reveal">
+          <div class="quote-mark">“</div>
+          <p>${t.text}</p>
+          <div class="testi-who">
+            <span class="testi-avatar">IG</span>
+            <span><span class="t-name">${t.name}</span><br><span class="t-role">${t.role}</span></span>
+          </div>
+        </article>`).join("");
+
+      /* Community */
+      document.getElementById("home-community").innerHTML = [
+        { icon: "message-circle", title: "WhatsApp Support", text: "Chat with a counsellor — number being connected soon." },
+        { icon: "facebook", title: "Facebook Page", text: "Follow our page for updates — link coming soon." },
+        { icon: "youtube", title: "Guidance Videos", text: "Student guidance videos will be added on YouTube." },
+        { icon: "map-pin", title: "Visit Our Office", text: "Meet us in Chattagram — address details on the contact page." },
+      ].map((c) => `
+        <a class="community-card reveal" href="pages/contact.html">
+          <span class="c-icon">${I(c.icon)}</span>
+          <h3>${c.title}</h3>
+          <p>${c.text}</p>
+        </a>`).join("");
+    })();
+  </script>
+</body>
+</html>

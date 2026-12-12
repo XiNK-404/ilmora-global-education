@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Destinations — ILMORA GLOBAL EDUCATION</title>
+  <meta name="description" content="Explore study destinations with ILMORA GLOBAL EDUCATION — Malaysia as our main destination, plus opportunities across Europe, Asia and Oceania.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/css/flag-icons.min.css">
+  <link rel="stylesheet" href="../css/style.css?v=9">
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-tabs">
+        <a href="../index.html">For Students</a>
+        <a href="universities.html">For Institutions</a>
+        <a href="services.html">For Agents</a>
+      </div>
+      <div class="topbar-links">
+        <a href="faq.html">FAQs</a><a href="admission.html">Admission</a><a href="destinations.html" class="active">Destinations</a><a href="contact.html">Contact Us</a><a href="about.html">About Us</a>
+      </div>
+      <div class="topbar-more-wrap">
+        <button class="topbar-more" aria-haspopup="true">More ▾</button>
+        <div class="topbar-more-panel">
+          <a href="faq.html">FAQs</a><a href="admission.html">Admission</a><a href="destinations.html" class="active">Destinations</a><a href="contact.html">Contact Us</a><a href="about.html">About Us</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <header class="site-header" id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Study Destinations</h1>
+        <p>From Malaysia to Europe, Asia and Oceania — discover where your studies could take you.</p>
+      </div>
+    </section>
+
+    <!-- Malaysia — main destination -->
+    <section>
+      <div class="container">
+        <div class="promo-band reveal" style="border-radius:16px;overflow:hidden;max-width:1080px;margin:0 auto;background-image:url('https://images.unsplash.com/photo-1596422846543-75c6fc197f07?q=80&w=1800&auto=format&fit=crop')">
+          <div class="promo-inner">
+            <span class="eyebrow-chip">★ Main Study Destination</span>
+            <h2>Study in Malaysia</h2>
+            <p id="my-intro"></p>
+            <a href="universities.html" class="btn btn-primary">Browse Malaysian Universities</a>
+          </div>
+        </div>
+
+        <div class="section-head reveal" style="margin-top:54px">
+          <h2>Why Study in <span class="hl">Malaysia?</span></h2>
+        </div>
+        <div class="svc-grid" id="my-why"></div>
+
+        <div class="testi-grid" style="margin-top:44px">
+          <div class="testi-card reveal"><h3 style="margin-bottom:10px">🎓 Higher Education Opportunities</h3><p id="my-edu" style="font-style:normal;color:var(--gray-500)"></p></div>
+          <div class="testi-card reveal"><h3 style="margin-bottom:10px">🏛️ Universities &amp; Student Environment</h3><p style="font-style:normal;color:var(--gray-500)">Malaysia hosts both well-established <strong>public universities</strong> and a wide range of <strong>private universities and university colleges</strong>, including respected Islamic universities. Campuses are modern and internationally oriented, with large international student communities — including many from Bangladesh.</p></div>
+          <div class="testi-card reveal"><h3 style="margin-bottom:10px">🤝 How We Support You</h3><ul id="my-support" style="font-style:normal;color:var(--gray-500);font-size:0.92rem"></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Europe -->
+    <section class="bg-soft" id="europe">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Study Destinations in <span class="hl">Europe</span></h2>
+        </div>
+        <div class="uni-grid" id="dest-europe"></div>
+      </div>
+    </section>
+
+    <!-- Asia & Oceania -->
+    <section id="asia-oceania">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Study Destinations in <span class="hl">Asia &amp; Oceania</span></h2>
+        </div>
+        <div class="uni-grid" id="dest-asia"></div>
+      </div>
+    </section>
+
+    <section class="bg-soft">
+      <div class="container">
+        <div class="contact-band reveal">
+          <div><h2>Not Sure Which Destination Suits You?</h2><p>Talk to our counsellors — we'll help you compare options based on your qualifications, goals and budget.</p></div>
+          <a href="contact.html" class="btn btn-primary">Free Consultation</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+  <script src="../js/data.js"></script>
+  <script src="../js/icons.js"></script>
+  <script src="../js/render.js"></script>
+  <script src="../js/auth.js"></script>
+  <script src="../js/main.js"></script>
+  <script>
+    (function () {
+      const I = (n) => window.Icons.get(n);
+      document.getElementById("my-intro").textContent = window.MALAYSIA_DETAILS.intro;
+      document.getElementById("my-edu").textContent = window.MALAYSIA_DETAILS.education;
+      document.getElementById("my-support").innerHTML = window.MALAYSIA_DETAILS.support.map((s) => `<li style="margin-bottom:8px">${I("check")} ${s}</li>`).join("");
+      document.getElementById("my-why").innerHTML = window.MALAYSIA_DETAILS.why.map((w, i) => `
+        <article class="svc-card reveal ${["rose", "cyan", "violet", "amber", "emerald", "sky"][i % 6]}">
+          <div class="grid-pattern"></div>
+          <div class="svc-icon-tile">${I(["award", "sparkles", "globe", "message-circle", "plane-takeoff", "building"][i % 6])}</div>
+          <h4>${w.title}</h4><p>${w.text}</p>
+        </article>`).join("");
+
+      const COUNTRY_PHOTOS = {
+        "United Kingdom": "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?q=80&w=800&auto=format&fit=crop",
+        "Sweden": "https://images.unsplash.com/photo-1493246507139-91e8fad9978e?q=80&w=800&auto=format&fit=crop",
+        "Switzerland": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=800&auto=format&fit=crop",
+        "Norway": "../images/norway.jpg",
+        "Hungary": "../images/hungary.jpg",
+        "Italy": "https://images.unsplash.com/photo-1528114039593-4366cc08227d?q=80&w=800&auto=format&fit=crop",
+        "Germany": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?q=80&w=800&auto=format&fit=crop",
+        "Portugal": "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?q=80&w=800&auto=format&fit=crop",
+        "Poland": "https://images.unsplash.com/photo-1519677100203-a0e668c92439?q=80&w=800&auto=format&fit=crop",
+        "Cyprus": "https://images.unsplash.com/photo-1533105079780-92b9be482077?q=80&w=800&auto=format&fit=crop",
+        "Latvia": "https://images.unsplash.com/photo-1470004914212-05527e49370b?q=80&w=800&auto=format&fit=crop",
+        "Lithuania": "../images/lithuania.jpg",
+        "Turkey": "../images/turkey.jpg",        "China": "https://images.unsplash.com/photo-1535139262971-c51845709a48?q=80&w=800&auto=format&fit=crop",
+        "Japan": "https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?q=80&w=800&auto=format&fit=crop",
+        "Australia": "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?q=80&w=800&auto=format&fit=crop",
+        "New Zealand": "https://images.unsplash.com/photo-1507699622108-4be3abd695ad?q=80&w=800&auto=format&fit=crop",
+      };
+      const card = (d) => `
+        <article class="uni-card reveal">
+          <a class="uni-photo" href="contact.html?destination=${encodeURIComponent(d.name)}" style="background-image:url('${COUNTRY_PHOTOS[d.name] || ""}');${COUNTRY_PHOTOS[d.name] ? "" : "background:linear-gradient(135deg,#24437a,#16305c)"}" aria-label="${d.name}">
+            <span class="uni-cat-tag">${d.name}</span>
+          </a>
+          <div class="uni-body">
+            <h3>${window.flagSvg(d.name)} ${d.name}</h3>
+            <p style="color:var(--gray-500);font-size:0.9rem">${d.intro}</p>
+            <p style="color:var(--gray-500);font-size:0.85rem"><strong style="color:var(--ink)">Why consider it?</strong> ${d.why}</p>
+            <a href="contact.html?destination=${encodeURIComponent(d.name)}" class="btn btn-primary btn-sm">Enquire Now</a>
+          </div>
+        </article>`;
+      document.getElementById("dest-europe").innerHTML = window.DESTINATIONS.filter((d) => d.region === "europe").map(card).join("");
+      document.getElementById("dest-asia").innerHTML = window.DESTINATIONS.filter((d) => d.region === "asia").map(card).join("");
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Malaysian Universities — ILMORA GLOBAL EDUCATION</title>
+  <meta name="description" content="Directory of Malaysian universities — private, Islamic and public — that international students can enquire about through ILMORA GLOBAL EDUCATION.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/css/flag-icons.min.css">
+  <link rel="stylesheet" href="../css/style.css?v=9">
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-tabs">
+        <a href="../index.html">For Students</a>
+        <a href="universities.html" class="active">For Institutions</a>
+        <a href="services.html">For Agents</a>
+      </div>
+      <div class="topbar-links">
+        <a href="faq.html">FAQs</a><a href="admission.html">Admission</a><a href="destinations.html">Destinations</a><a href="contact.html">Contact Us</a><a href="about.html">About Us</a>
+      </div>
+      <div class="topbar-more-wrap">
+        <button class="topbar-more" aria-haspopup="true">More ▾</button>
+        <div class="topbar-more-panel">
+          <a href="faq.html">FAQs</a><a href="admission.html">Admission</a><a href="destinations.html">Destinations</a><a href="contact.html">Contact Us</a><a href="about.html">About Us</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <header class="site-header" id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Malaysian Universities</h1>
+        <p>Explore 33 private, Islamic and public universities in Malaysia — enquire about any of them and we'll guide you from there.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:44px" id="cat-filter" role="group" aria-label="Filter universities by category">
+          <button data-cat="all" class="btn btn-primary btn-sm">All Universities</button>
+          <button data-cat="private" class="btn btn-outline-blue btn-sm">Private Universities</button>
+          <button data-cat="islamic" class="btn btn-outline-blue btn-sm">Islamic Universities</button>
+          <button data-cat="public" class="btn btn-outline-blue btn-sm">Public Universities</button>
+        </div>
+
+        <div id="uni-sections"></div>
+
+        <div class="status-card reveal" style="margin-top:20px">
+          <div class="status-info">
+            <p style="font-size:0.88rem">
+              Note: University names, categories and operating status should be verified against official sources before any
+              application is submitted. Logos are shown as neutral text placeholders — no official partnership with any
+              university is implied. Rankings, tuition fees and admission requirements are intentionally not listed.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-soft">
+      <div class="container">
+        <div class="contact-band reveal">
+          <div><h2>Found a University You Like?</h2><p>Tell us which university or program interests you and we'll guide you through the next steps.</p></div>
+          <a href="contact.html" class="btn btn-primary">Enquire Now</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+  <script src="../js/data.js"></script>
+  <script src="../js/icons.js"></script>
+  <script src="../js/render.js"></script>
+  <script src="../js/auth.js"></script>
+  <script src="../js/main.js"></script>
+  <script>
+    (function () {
+      const REAL_PHOTOS = {
+          "Alpha University College": "../images/alpha.jpg",
+          "Asia Pacific University (APU)": "../images/apu.jpg",
+          "Taylor's University": "../images/taylors.jpg",
+          "Sunway University": "../images/sunway.jpg",
+          "University of Malaya (UM)": "../images/um.jpg",
+          "International Islamic University Malaysia (IIUM)": "../images/iium.jpg",
+          "Universiti Teknologi Malaysia (UTM)": "../images/utm.jpg",
+          "City University Malaysia": "../images/city.jpg",
+          "Lincoln University College": "../images/lincoln.jpg",
+          "King's University College": "../images/kings.jpg",
+          "SEGi University": "../images/segi.jpg",
+          "Universiti Tun Abdul Razak (UNIRAZAK)": "../images/unirazak.jpg",
+          "University of Cyberjaya": "../images/cyberjaya.jpg",
+          "MAHSA University": "../images/mahsa.jpg",
+          "Universiti Kuala Lumpur (UniKL)": "../images/unikl.jpg",
+          "UCSI University": "../images/ucsi.jpg",
+          "INTI International University": "../images/inti.jpg",
+          "Multimedia University (MMU)": "../images/mmu.jpg",
+          "Limkokwing University of Creative Technology": "../images/limkokwing.jpg",
+          "HELP University": "../images/help.jpg",
+          "Binary University of Management & Entrepreneurship": "../images/binary.jpg",
+          "Manipal International University": "../images/manipal.jpg",
+          "Quest International University": "../images/quest.jpg",
+          "Infrastructure University Kuala Lumpur (IUKL)": "../images/iukl.jpg",
+          "Nilai University": "../images/nilai.jpg",
+          "First City University College": "../images/firstcity.jpg",
+          "Universiti Sains Islam Malaysia (USIM)": "../images/usim.jpg",
+          "Al-Madinah International University (MEDIU)": "../images/mediu.jpg",
+          "Universiti Islam Antarabangsa Sultan Abdul Halim Mu'adzam Shah (UniSHAMS)": "../images/unishams.jpg",
+          "Kolej Universiti Islam Antarabangsa Selangor (KUIS)": "../images/kuis.jpg",
+          "Universiti Kebangsaan Malaysia (UKM)": "../images/ukm.jpg",
+          "Universiti Putra Malaysia (UPM)": "../images/upm.jpg",
+          "Universiti Sains Malaysia (USM)": "../images/usm.jpg",
+        };
+        const CAMPUS_BY_CAT = {
+          private: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=900&auto=format&fit=crop",
+          islamic: "../images/iium.jpg",
+          public: "https://images.unsplash.com/photo-1562774053-701939374585?q=80&w=900&auto=format&fit=crop",
+        };
+      const sectionsEl = document.getElementById("uni-sections");
+      sectionsEl.innerHTML = window.UNI_CATEGORIES.map((cat) => `
+        <div class="uni-section" data-cat="${cat.id}" style="margin-bottom:52px">
+          <div class="section-head" style="text-align:left;margin:0 0 28px">
+            <h2 style="font-size:1.6rem">${cat.label} <span style="color:var(--gray-500);font-weight:400;font-size:1rem">(${window.UNIVERSITIES[cat.id].length})</span></h2>
+            <p style="text-align:left">${cat.blurb}</p>
+          </div>
+          <div class="uni-grid">
+            ${window.UNIVERSITIES[cat.id].map((u) => `
+            <article class="uni-card reveal" data-cat="${cat.id}">
+              <div class="uni-photo" style="background-image:url('${REAL_PHOTOS[u.name] || CAMPUS_BY_CAT[cat.id]}')" role="img" aria-label="University campus">
+                <span class="uni-cat-tag">${ { private: "Private University", islamic: "Islamic University", public: "Public University" }[cat.id] }</span>
+              </div>
+              <div class="uni-body">
+                <h3>${u.name}</h3>
+                <div class="uni-loc">${window.Icons.get("map-pin")} Malaysia</div>
+                ${u.flag ? `<div class="uni-flag-note">⚠ ${u.flag}</div>` : ""}
+                <div class="uni-tags">
+                  <span class="tag prog">International Students</span>
+                  <span class="tag rank">English-Medium*</span>
+                </div>
+                <a href="contact.html?subject=${encodeURIComponent("Enquiry: " + u.name)}" class="btn btn-primary btn-sm">Enquire Now</a>
+              </div>
+            </article>`).join("")}
+          </div>
+        </div>`).join("");
+
+      const filter = document.getElementById("cat-filter");
+      filter.addEventListener("click", (e) => {
+        const btn = e.target.closest("button");
+        if (!btn) return;
+        filter.querySelectorAll("button").forEach((b) => { b.classList.remove("btn-primary"); b.classList.add("btn-outline-blue"); });
+        btn.classList.remove("btn-outline-blue");
+        btn.classList.add("btn-primary");
+        const cat = btn.dataset.cat;
+        sectionsEl.querySelectorAll(".uni-section").forEach((sec) => {
+          sec.style.display = (cat === "all" || sec.dataset.cat === cat) ? "" : "none";
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Services — ILMORA GLOBAL EDUCATION</title>
+  <meta name="description" content="Services from ILMORA GLOBAL EDUCATION: university admission assistance, student visa guidance, accommodation, medical checkup help, airport pickup, pre-departure and on-site student support.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/css/flag-icons.min.css">
+  <link rel="stylesheet" href="../css/style.css?v=9">
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-tabs">
+        <a href="../index.html">For Students</a>
+        <a href="universities.html">For Institutions</a>
+        <a href="services.html" class="active">For Agents</a>
+      </div>
+      <div class="topbar-links">
+        <a href="faq.html">FAQs</a><a href="admission.html">Admission</a><a href="destinations.html">Destinations</a><a href="contact.html">Contact Us</a><a href="about.html">About Us</a>
+      </div>
+      <div class="topbar-more-wrap">
+        <button class="topbar-more" aria-haspopup="true">More ▾</button>
+        <div class="topbar-more-panel">
+          <a href="faq.html">FAQs</a><a href="admission.html">Admission</a><a href="destinations.html">Destinations</a><a href="contact.html">Contact Us</a><a href="about.html">About Us</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <header class="site-header" id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Our Services</h1>
+        <p>Support at every stage of your study abroad journey — from admission to arrival and beyond.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="svc-grid" id="services-grid" style="grid-template-columns:repeat(1,1fr)"></div>
+        <style>@media(min-width:768px){#services-grid{grid-template-columns:repeat(2,1fr)!important}}</style>
+        <div class="status-card reveal" style="margin-top:36px">
+          <div class="status-info">
+            <p style="font-size:0.88rem;margin:0">
+              Please note: we provide guidance and assistance throughout these processes. Final admission and visa
+              decisions are made by universities and immigration authorities.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-soft">
+      <div class="container">
+        <div class="contact-band reveal">
+          <div><h2>Need Help with Any of These Services?</h2><p>Contact us today and tell us where you are in your study abroad journey — we'll take it from there.</p></div>
+          <a href="contact.html" class="btn btn-primary">Contact Us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+  <script src="../js/data.js"></script>
+  <script src="../js/icons.js"></script>
+  <script src="../js/render.js"></script>
+  <script src="../js/auth.js"></script>
+  <script src="../js/main.js"></script>
+  <script>
+    (function () {
+      const I = (n) => window.Icons.get(n);
+      const meta = [
+        { icon: "graduation-cap", cls: "rose" },
+        { icon: "file-search", cls: "cyan" },
+        { icon: "bed-double", cls: "violet" },
+        { icon: "stethoscope", cls: "amber" },
+        { icon: "plane-takeoff", cls: "emerald" },
+        { icon: "clipboard-check", cls: "sky" },
+        { icon: "handshake", cls: "rose" },
+      ];
+      document.getElementById("services-grid").innerHTML =
+        window.SERVICES.map((s, i) => `
+        <article class="svc-card reveal ${meta[i].cls}" style="text-align:left;align-items:flex-start">
+          <div class="grid-pattern"></div>
+          <div class="svc-icon-tile" style="margin-left:0">${I(meta[i].icon)}</div>
+          <h4>${s.title}</h4>
+          <p style="margin-bottom:14px">${s.desc}</p>
+          <ul class="svc-sub">
+            ${s.items.map((it) => `<li>${I("check")} ${it}</li>`).join("")}
+          </ul>
+        </article>`).join("");
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQs — ILMORA GLOBAL EDUCATION</title>
+  <meta name="description" content="Frequently asked questions about studying abroad with ILMORA GLOBAL EDUCATION — applying to Malaysian universities, visas, accommodation and more.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/css/flag-icons.min.css">
+  <link rel="stylesheet" href="../css/style.css?v=9">
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-tabs">
+        <a href="../index.html">For Students</a>
+        <a href="universities.html">For Institutions</a>
+        <a href="services.html">For Agents</a>
+      </div>
+      <div class="topbar-links">
+        <a href="faq.html" class="active">FAQs</a><a href="admission.html">Admission</a><a href="destinations.html">Destinations</a><a href="contact.html">Contact Us</a><a href="about.html">About Us</a>
+      </div>
+      <div class="topbar-more-wrap">
+        <button class="topbar-more" aria-haspopup="true">More ▾</button>
+        <div class="topbar-more-panel">
+          <a href="faq.html" class="active">FAQs</a><a href="admission.html">Admission</a><a href="destinations.html">Destinations</a><a href="contact.html">Contact Us</a><a href="about.html">About Us</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <header class="site-header" id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Frequently Asked Questions</h1>
+        <p>Answers to the questions students and parents ask us most often.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container" style="max-width:860px">
+        <div id="faq-list"></div>
+        <p style="text-align:center;color:var(--gray-500);font-size:0.9rem;margin-top:32px">
+          Didn't find your answer? <a href="contact.html" style="color:var(--primary);font-weight:600">Send us your question</a> — we're happy to help.
+        </p>
+      </div>
+    </section>
+
+    <section class="bg-soft">
+      <div class="container">
+        <div class="contact-band reveal">
+          <div><h2>Still Have Questions?</h2><p>Speak directly with a counsellor in a free, no-obligation consultation.</p></div>
+          <a href="contact.html" class="btn btn-primary">Free Consultation</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+  <script src="../js/data.js"></script>
+  <script src="../js/icons.js"></script>
+  <script src="../js/render.js"></script>
+  <script src="../js/auth.js"></script>
+  <script src="../js/main.js"></script>
+  <script>
+    document.getElementById("faq-list").innerHTML =
+      window.FAQS.map((f) => window.Render.faqItem(f)).join("");
+  </script>
+</body>
+</html>
